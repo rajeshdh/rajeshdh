@@ -30,7 +30,7 @@ Built for roofing, restoration and specialty contractors.
 - **Fixed prices, paid by milestone.** No hourly billing.
 - **Start small:** a one-week paid review ($1,500) maps how you bid today, ranks the 3 fixes that would save the most time, and shows a clickable demo of the top one.
 
-👉 **[See what we build at eunix.tech](https://www.eunix.tech)** or [book a free call](https://cal.com/rajesh-dhiman/15min).
+👉 **[See the contractor page](https://www.eunix.tech/contractors)** or [book a free call](https://cal.com/rajesh-dhiman/15min).
 
 ## 🛠️ Tech I build with
 
