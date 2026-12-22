@@ -1,94 +1,51 @@
-# Hi there! 👋 I'm Rajesh Dhiman
+# Hi, I'm Rajesh Dhiman 👋
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=AI+Automation+Engineer;Full+Stack+Developer;Founder+of+Eunix+Tech;Building+Real+AI+Workflows" alt="Typing SVG" />
-</div>
+### I build estimating and bid tools that help US contractors send bids faster.
 
-## 🚀 About Me
+Founder of **[Eunix Tech](https://www.eunix.tech)**. Software engineer since 2012, 4 years at Alloy Automation. My team works from Mohali, India, on US business hours.
 
-I'm a Full Stack Developer and AI Automation Engineer with 12+ years of experience building scalable systems, AI agents, automation workflows, and real business solutions.
+## 🏗️ The problem I work on
 
-I run **Eunix Tech**, a premium AI automation agency that helps founders automate operations, save time, and scale faster using:
+If you run a contracting company, you probably know this: bids take days, one estimator carries the whole pipeline, prices live in old spreadsheets, and quotes go out with nobody following up. By the time the number is ready, the job may have gone to someone faster.
 
-- ✅ AI agents
-- ✅ n8n & Zapier workflows
-- ✅ MCP servers
-- ✅ Data extraction systems
-- ✅ Invoice & finance automation
-- ✅ End-to-end automation solutions
+I build software that fixes that, around the way your company already prices work.
 
-### What I'm focused on now:
+## 🧰 What my team builds for contractors
 
-- 🔧 Building **ai-agent-flow** — a TypeScript-based framework for AI agent workflow orchestration.
-- ⚙️ Building real automation systems for US founders, agencies, and startups.
-- 📚 Exploring advanced LLM orchestration, tool calling, and multi-agent systems.
-- 🧩 Designing AI workflows that solve real business problems.
-- 🧵 Sharing content about AI, automation, dev tools, and engineering.
+- **Estimate builder:** pick the job type, enter the measurements, and get a priced estimate from your own unit costs, markups and templates.
+- **Proposal and quote follow-up:** proposals that look the same every time, reminders to follow up, and every open bid in one place.
+- **Plan-reading helper:** upload a plan set or scope sheet and get a first pass at quantities for your estimator to check.
+- **Purchase orders and vendor ordering:** once a job is won, the estimate turns into material orders without retyping.
 
-If you need help with automation, AI agent systems, or workflow architecture, I'm here.
+Built for roofing, restoration and specialty contractors.
 
-## 🧠 What I Do / My Expertise
+## 📋 Recent work
 
-- ✅ AI Agent Development
-- ✅ Workflow Automation (n8n, Zapier, custom Node.js flows)
-- ✅ MCP Server Development
-- ✅ API Integrations & Backend Systems
-- ✅ Custom SaaS Automation Solutions
-- ✅ Data Extraction & Processing
-- ✅ Technical Architecture for AI-driven products
-- ✅ Full-stack engineering (React, Node, TS)
+- **Bid-estimating platform for a South Florida restoration contractor.** They were pricing jobs by hand in spreadsheets across several trades. We built one platform around their own price book and job types, so their team builds estimates in one place with the same pricing every time.
+- **AI invoice pipeline for a US construction company.** Reads, checks and routes invoices into QuickBooks, saving about 20 hours of manual work a month. [Read the case study](https://www.eunix.tech/case-study-invoice-automation)
 
-## 🏢 My Company: Eunix Tech
+## 🤝 How we work with US contractors
 
-At **Eunix Tech**, we build real-world automation and AI systems that help businesses save time and reduce manual work.
+- **Calls on your clock:** 9 am to noon Eastern, Monday to Friday.
+- **Fixed prices, paid by milestone.** No hourly billing.
+- **Start small:** a one-week paid review ($1,500) maps how you bid today, ranks the 3 fixes that would save the most time, and shows a clickable demo of the top one.
 
-### Our Core Services:
+👉 **[See the contractor page]([CONTRACTOR PAGE LINK])** or [book a free call](https://cal.com/rajesh-dhiman/15min).
 
-#### ✅ Free Automation Audit
+## 🛠️ Tech I build with
 
-We identify bottlenecks, map automations, and estimate time saved.
-
-#### ✅ Workflow Setup (5–7 days)
-
-We build one complete production-ready workflow.
-
-#### ✅ AI Agent Build (10–14 days)
-
-Custom AI agents that work with your business data and tools.
-
-👉 More details: https://www.eunix.tech/services
-
-## 🌟 Featured Open Source Projects
-
-### 🔹 ai-agent-flow
-
-A TypeScript-based framework to build modular AI workflows.
-
-### 🔹 ai-agent-flow-examples
-
-Practical examples for building AI workflows.
-
-### 🔹 mcp-news-server
-
-An MCP-style wrapper around the Hacker News API.
-
-## 📝 Latest Blog Posts
-
-- [A2A vs MCP: Agent Chatter vs Contract Clarity](https://www.eunix.tech/blog)
-- [How I Turned a REST API into an MCP Server](https://www.eunix.tech/blog)
-- [Exploring Progressive Web Apps (PWAs)](https://www.eunix.tech/blog)
-- [The Hidden Power of useRef](https://www.eunix.tech/blog)
-- [React 18's Server Side Rendering](https://www.eunix.tech/blog)
-
-## 🛠️ Tech Stack
-
-**Languages:** JavaScript, TypeScript, Node.js  
-**Frontend:** React, Next.js  
-**AI Tools:** OpenAI, Claude, Vertex AI  
+**Languages:** TypeScript, JavaScript, Node.js  
+**Apps:** Next.js, React  
+**AI:** Claude, OpenAI, Vertex AI  
 **Automation:** n8n, Zapier, Make  
-**Backend:** Express, MongoDB, Postgres, Redis  
-**Cloud:** AWS, Vercel, Render  
-**Other:** Zod, MCP, Webhooks
+**Data:** MongoDB, Postgres, Redis  
+**Cloud:** AWS, Vercel, Render
+
+## 🔹 Open source
+
+- **ai-agent-flow:** a TypeScript framework for building modular AI workflows.
+- **ai-agent-flow-examples:** practical examples for ai-agent-flow.
+- **mcp-news-server:** an MCP wrapper around the Hacker News API.
 
 ## 📊 GitHub Stats
 
@@ -97,37 +54,14 @@ An MCP-style wrapper around the Hacker News API.
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajeshdh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshdh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
-## 🏆 GitHub Trophies
+## 📫 Connect
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rajeshdh&theme=tokyonight&no-frame=true&margin-w=15" alt="GitHub Trophies" />
-</div>
-
-## 🤝 Connect with Me
-
-<div align="center">
-  <a href="https://twitter.com/rajeshdh"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://www.eunix.tech"><img src="https://img.shields.io/badge/Eunix_Tech-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Eunix Tech" /></a>
   <a href="https://www.linkedin.com/in/rajeshdh"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.eunix.tech"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
-</div>
-
-## 💰 Support My Work
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rajeshdh&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-</div>
-
----
-
-<div align="center">
-
-_"Automation is not about replacing people. It is about removing the work that slows them down."_
-
+  <a href="https://www.rajeshdhiman.in"><img src="https://img.shields.io/badge/rajeshdhiman.in-2E9EF7?style=for-the-badge&logo=About.me&logoColor=white" alt="rajeshdhiman.in" /></a>
+  <a href="https://twitter.com/rajeshdh"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
 </div>
