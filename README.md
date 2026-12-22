@@ -28,7 +28,7 @@ Built for roofing, restoration and specialty contractors.
 
 - **Calls on your clock:** 9 am to noon Eastern, Monday to Friday.
 - **Fixed prices, paid by milestone.** No hourly billing.
-- **Start small:** a one-week paid review ([PRICE]) maps how you bid today, ranks the 3 fixes that would save the most time, and shows a clickable demo of the top one.
+- **Start small:** a one-week paid review ($1,500) maps how you bid today, ranks the 3 fixes that would save the most time, and shows a clickable demo of the top one.
 
 👉 **[See the contractor page]([CONTRACTOR PAGE LINK])** or [book a free call](https://cal.com/rajesh-dhiman/15min).
 
